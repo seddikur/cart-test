@@ -105,5 +105,14 @@ DeliveryCalculator (B5, DECISIONS §8–11):
 
 Один метод: `Unit core/delivery/DeliveryCalculatorTest:testExpressNeverFree` (см. PHPDoc в тестах).
 
+PaymentSplitter (B6, DECISIONS §14–16):
 
+```bash
+./vendor/bin/codecept run Unit core/payment
+./vendor/bin/codecept run Unit core/payment/PaymentSplitterTest
+```
+
+Один метод: `Unit core/payment/PaymentSplitterTest:testRoundingRemainderGoesToSecond` (см. PHPDoc в тестах).
+
+Ожидаемый результат `Unit core/payment`: `OK (8 tests, …)`.
 
