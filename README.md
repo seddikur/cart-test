@@ -74,5 +74,15 @@ Product / Category / CategoryTree
 
 Один метод: `Unit core/catalog/CategoryTreeTest:testTakesMaximumAmongActiveSales` (см. PHPDoc в тестах).
 
+PromoCode / PromoException (B3, DECISIONS §5–7):
+
+```bash
+./vendor/bin/codecept run Unit core/promo
+./vendor/bin/codecept run Unit core/promo/PromoCodeTest
+./vendor/bin/codecept run Unit core/promo/PromoExceptionTest
+```
+
+Один метод: `Unit core/promo/PromoCodeTest:testAssertFailsWhenBaseBelowMin` (см. PHPDoc в тестах).
+
 
 
