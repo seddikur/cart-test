@@ -84,5 +84,15 @@ PromoCode / PromoException (B3, DECISIONS §5–7):
 
 Один метод: `Unit core/promo/PromoCodeTest:testAssertFailsWhenBaseBelowMin` (см. PHPDoc в тестах).
 
+CartItem / InvalidCartException (B4, валидность входа → HTTP 400):
 
+```bash
+./vendor/bin/codecept run Unit core/cart
+./vendor/bin/codecept run Unit core/cart/CartItemTest
+./vendor/bin/codecept run Unit core/cart/InvalidCartExceptionTest
+```
+
+Один метод: `Unit core/cart/CartItemTest:testListFromPayloadRejectsEmpty` (см. PHPDoc в тестах).
+
+Ожидаемый результат `Unit core/cart`: `OK (13 tests, …)`.
 
