@@ -116,3 +116,15 @@ PaymentSplitter (B6, DECISIONS §14–16):
 
 Ожидаемый результат `Unit core/payment`: `OK (8 tests, …)`.
 
+CartCalculator + JSON (C, склейка правил):
+
+```bash
+./vendor/bin/codecept run Unit services/CartCalculatorTest
+```
+
+Один метод: `Unit services/CartCalculatorTest:testPromoAfterLineDiscount` (см. PHPDoc в тестах).
+
+Данные: `data/catalog.json`, `data/promos.json`.
+
+Ожидаемый результат `Unit services/CartCalculatorTest`: `OK (9 tests, …)`.
+

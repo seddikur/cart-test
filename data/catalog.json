@@ -1,0 +1,74 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "parentId": null,
+      "hidden": false,
+      "name": "Спортпит",
+      "salePercent": 10,
+      "saleFrom": "2026-01-01",
+      "saleTo": "2026-12-31"
+    },
+    {
+      "id": 2,
+      "parentId": 1,
+      "hidden": false,
+      "name": "Протеин"
+    },
+    {
+      "id": 3,
+      "parentId": null,
+      "hidden": true,
+      "name": "Архив",
+      "salePercent": 50,
+      "saleFrom": "2026-01-01",
+      "saleTo": "2026-12-31"
+    },
+    {
+      "id": 4,
+      "parentId": null,
+      "hidden": false,
+      "name": "Мерч",
+      "salePercent": 15,
+      "saleFrom": "2026-01-01",
+      "saleTo": "2026-12-31"
+    }
+  ],
+  "products": [
+    {
+      "id": 101,
+      "name": "Whey Protein 1 кг",
+      "price": 1990,
+      "legalEntityId": 1,
+      "categoryIds": [2]
+    },
+    {
+      "id": 102,
+      "name": "BCAA 300 г",
+      "price": 990,
+      "legalEntityId": 1,
+      "categoryIds": [2]
+    },
+    {
+      "id": 201,
+      "name": "Футболка",
+      "price": 1500,
+      "legalEntityId": 2,
+      "categoryIds": [4]
+    },
+    {
+      "id": 202,
+      "name": "Кепка",
+      "price": 800,
+      "legalEntityId": 2,
+      "categoryIds": [4]
+    },
+    {
+      "id": 9001,
+      "name": "Шейкер в подарок",
+      "price": 0,
+      "legalEntityId": 1,
+      "categoryIds": [1]
+    }
+  ]
+}
