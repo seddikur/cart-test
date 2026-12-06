@@ -36,7 +36,7 @@ $config = [
         'errorHandler' => [
             'errorAction' => 'site/error',
         ],
-        // cartCalculator подключается после реализации CartCalculator + JsonCatalogRepository
+        // cartCalculator: после CartCalculator (services) + JsonCatalogRepository; core пока без DI
         'mailer' => \yii\mail\MailerInterface::class,
         'log' => [
             'traceLevel' => YII_DEBUG ? 3 : 0,
