@@ -94,7 +94,7 @@ CartItem / InvalidCartException (B4, валидность входа → HTTP 40
 
 Один метод: `Unit core/cart/CartItemTest:testListFromPayloadRejectsEmpty` (см. PHPDoc в тестах).
 
-Ожидаемый результат `Unit core/cart`: `OK (13 tests, …)`.
+
 
 DeliveryCalculator (B5, DECISIONS §8–11):
 
@@ -105,5 +105,5 @@ DeliveryCalculator (B5, DECISIONS §8–11):
 
 Один метод: `Unit core/delivery/DeliveryCalculatorTest:testExpressNeverFree` (см. PHPDoc в тестах).
 
-Ожидаемый результат `Unit core/delivery`: `OK (8 tests, …)`.
+
 
