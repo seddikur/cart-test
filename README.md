@@ -53,9 +53,26 @@ composer tests
 ```
 
 
+Money / Discount 
+
 ```bash
-./vendor/bin/codecept run Unit core/pricing/MoneyTest --env php-builtin
-./vendor/bin/codecept run Unit core/pricing/DiscountTest --env php-builtin
+./vendor/bin/codecept run Unit core/pricing
+./vendor/bin/codecept run Unit core/pricing/MoneyTest
+./vendor/bin/codecept run Unit core/pricing/DiscountTest
 ```
+
+Один метод: `Unit core/pricing/MoneyTest:testStoresIntegerRubles` (см. PHPDoc в тестах).
+
+Product / Category / CategoryTree 
+
+```bash
+./vendor/bin/codecept run Unit core/catalog
+./vendor/bin/codecept run Unit core/catalog/ProductTest
+./vendor/bin/codecept run Unit core/catalog/CategoryTest
+./vendor/bin/codecept run Unit core/catalog/CategoryTreeTest
+```
+
+Один метод: `Unit core/catalog/CategoryTreeTest:testTakesMaximumAmongActiveSales` (см. PHPDoc в тестах).
+
 
 

@@ -15,7 +15,7 @@ final class Money
         private readonly int $amount,
     ) {
         if ($this->amount < 0) {
-            throw new InvalidArgumentException('Money amount must be >= 0.');
+            throw new InvalidArgumentException('Сумма Money должна быть >= 0.');
         }
     }
 
@@ -41,7 +41,7 @@ final class Money
     public function multiply(int $quantity): self
     {
         if ($quantity < 1) {
-            throw new InvalidArgumentException('Quantity must be >= 1.');
+            throw new InvalidArgumentException('Количество должно быть >= 1.');
         }
 
         return new self($this->amount * $quantity);

@@ -31,7 +31,7 @@ final class Discount
     private static function assertPercent(int $percent): void
     {
         if ($percent < 0 || $percent > 100) {
-            throw new InvalidArgumentException('Discount percent must be between 0 and 100.');
+            throw new InvalidArgumentException('Процент скидки должен быть от 0 до 100.');
         }
     }
 }
