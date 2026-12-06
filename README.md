@@ -96,3 +96,14 @@ CartItem / InvalidCartException (B4, валидность входа → HTTP 40
 
 Ожидаемый результат `Unit core/cart`: `OK (13 tests, …)`.
 
+DeliveryCalculator (B5, DECISIONS §8–11):
+
+```bash
+./vendor/bin/codecept run Unit core/delivery
+./vendor/bin/codecept run Unit core/delivery/DeliveryCalculatorTest
+```
+
+Один метод: `Unit core/delivery/DeliveryCalculatorTest:testExpressNeverFree` (см. PHPDoc в тестах).
+
+Ожидаемый результат `Unit core/delivery`: `OK (8 tests, …)`.
+
