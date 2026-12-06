@@ -79,5 +79,13 @@
             "type": "composer",
             "url": "https://asset-packagist.org"
         }
-    ]
+    ],
+    "autoload": {
+        "psr-4": {
+            "app\\": "",
+            "app\\core\\": "src/core/",
+            "app\\services\\": "src/services/",
+            "app\\repositories\\": "src/repositories/"
+        }
+    }
 }

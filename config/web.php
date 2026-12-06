@@ -36,6 +36,7 @@ $config = [
         'errorHandler' => [
             'errorAction' => 'site/error',
         ],
+        // cartCalculator подключается после реализации CartCalculator + JsonCatalogRepository
         'mailer' => \yii\mail\MailerInterface::class,
         'log' => [
             'traceLevel' => YII_DEBUG ? 3 : 0,
@@ -47,14 +48,17 @@ $config = [
             ],
         ],
         'db' => $db,
-        /*
+
         'urlManager' => [
             'enablePrettyUrl' => true,
             'showScriptName' => false,
             'rules' => [
+                'POST api/cart/calculate' => 'api/cart/calculate',
+                '' => 'site/index',                 // главная = страница корзины
+                '<controller:\w+>/<action:\w+>' => '<controller>/<action>',
             ],
         ],
-        */
+
     ],
     'params' => $params,
 ];
