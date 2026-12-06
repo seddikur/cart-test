@@ -25,6 +25,9 @@ $config = [
         'request' => [
             // !!! insert a secret key in the following (if it is empty) - this is required by cookie validation
             'cookieValidationKey' => 'Y0pE_okcn88M-86hYXdxmzk26ZNP50f_',
+            'parsers' => [
+                'application/json' => \yii\web\JsonParser::class,
+            ],
         ],
         'cache' => [
             'class' => \yii\caching\FileCache::class,
@@ -36,7 +39,12 @@ $config = [
         'errorHandler' => [
             'errorAction' => 'site/error',
         ],
-        // cartCalculator: после CartCalculator (services) + JsonCatalogRepository; core пока без DI
+        'cartCalculator' => static function (): \app\services\CartCalculator {
+            return new \app\services\CartCalculator(
+                new \app\repositories\JsonCatalogRepository(dirname(__DIR__) . DIRECTORY_SEPARATOR . 'data'),
+                new \DateTimeImmutable('now', new \DateTimeZone('Europe/Moscow')),
+            );
+        },
         'mailer' => \yii\mail\MailerInterface::class,
         'log' => [
             'traceLevel' => YII_DEBUG ? 3 : 0,

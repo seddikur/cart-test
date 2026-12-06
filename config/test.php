@@ -29,7 +29,11 @@ return [
             'basePath' => __DIR__ . '/../web/assets',
         ],
         'urlManager' => [
+            'enablePrettyUrl' => true,
             'showScriptName' => true,
+            'rules' => [
+                'POST api/cart/calculate' => 'api/cart/calculate',
+            ],
         ],
         'user' => [
             'identityClass' => \app\models\User::class,
@@ -37,13 +41,16 @@ return [
         'request' => [
             'cookieValidationKey' => 'test',
             'enableCsrfValidation' => false,
-            // but if you absolutely need it set cookie domain to localhost
-            /*
-            'csrfCookie' => [
-                'domain' => 'localhost',
+            'parsers' => [
+                'application/json' => \yii\web\JsonParser::class,
             ],
-            */
         ],
+        'cartCalculator' => static function (): \app\services\CartCalculator {
+            return new \app\services\CartCalculator(
+                new \app\repositories\JsonCatalogRepository(dirname(__DIR__) . DIRECTORY_SEPARATOR . 'data'),
+                new \DateTimeImmutable('2026-06-15 12:00:00', new \DateTimeZone('Europe/Moscow')),
+            );
+        },
     ],
     'params' => $params,
 ];

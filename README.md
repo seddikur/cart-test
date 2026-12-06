@@ -74,7 +74,7 @@ Product / Category / CategoryTree
 
 Один метод: `Unit core/catalog/CategoryTreeTest:testTakesMaximumAmongActiveSales` (см. PHPDoc в тестах).
 
-PromoCode / PromoException (B3, DECISIONS §5–7):
+PromoCode / PromoException 
 
 ```bash
 ./vendor/bin/codecept run Unit core/promo
@@ -95,8 +95,7 @@ CartItem / InvalidCartException (B4, валидность входа → HTTP 40
 Один метод: `Unit core/cart/CartItemTest:testListFromPayloadRejectsEmpty` (см. PHPDoc в тестах).
 
 
-
-DeliveryCalculator (B5, DECISIONS §8–11):
+DeliveryCalculator 
 
 ```bash
 ./vendor/bin/codecept run Unit core/delivery
@@ -105,7 +104,7 @@ DeliveryCalculator (B5, DECISIONS §8–11):
 
 Один метод: `Unit core/delivery/DeliveryCalculatorTest:testExpressNeverFree` (см. PHPDoc в тестах).
 
-PaymentSplitter (B6, DECISIONS §14–16):
+PaymentSplitter
 
 ```bash
 ./vendor/bin/codecept run Unit core/payment
@@ -114,7 +113,6 @@ PaymentSplitter (B6, DECISIONS §14–16):
 
 Один метод: `Unit core/payment/PaymentSplitterTest:testRoundingRemainderGoesToSecond` (см. PHPDoc в тестах).
 
-Ожидаемый результат `Unit core/payment`: `OK (8 tests, …)`.
 
 CartCalculator + JSON (C, склейка правил):
 
@@ -126,5 +124,16 @@ CartCalculator + JSON (C, склейка правил):
 
 Данные: `data/catalog.json`, `data/promos.json`.
 
-Ожидаемый результат `Unit services/CartCalculatorTest`: `OK (9 tests, …)`.
+
+API + DI (D):
+
+```bash
+./vendor/bin/codecept run Functional CartCalculateCest
+```
+
+Один метод: `Functional CartCalculateCest:calculateHappyPath` (см. PHPDoc в тесте).
+
+Endpoint: `POST /api/cart/calculate` (JSON). Компонент `cartCalculator` в `config/web.php`.
+
+
 
