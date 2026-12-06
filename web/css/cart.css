@@ -1,0 +1,221 @@
+/* Clear basic: тексты нейтральные; зелёный только у кнопки «Рассчитать» */
+
+.cart-demo {
+  --ink: #1f2937;
+  --muted: #6b7280;
+  --line: #e5e7eb;
+  --soft: #f9fafb;
+  --slate: #475569;
+  --blue: #3b5b7c;
+  --green: #6b9b7f;
+  --green-hover: #5a8a6e;
+  color: var(--ink);
+  max-width: 56rem;
+}
+
+.cart-demo h1 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.35rem;
+  color: var(--ink);
+}
+
+.cart-demo .cart-lead {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.cart-demo .cart-table {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.cart-demo .cart-table table {
+  margin: 0;
+}
+
+.cart-demo .cart-table thead th {
+  background: transparent;
+  color: var(--muted);
+  font-weight: 500;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid var(--line);
+  padding: 0.65rem 0.75rem;
+}
+
+.cart-demo .cart-table td {
+  border-color: var(--line);
+  padding: 0.65rem 0.75rem;
+  vertical-align: middle;
+  color: var(--ink);
+}
+
+.cart-demo .form-label {
+  color: var(--slate);
+}
+
+.cart-demo .form-check-label {
+  color: var(--ink);
+}
+
+.cart-demo .form-control,
+.cart-demo .form-select {
+  border-color: var(--line);
+  background: #fff;
+  color: var(--ink);
+}
+
+.cart-demo .form-control:focus,
+.cart-demo .form-select:focus {
+  border-color: #9ca3af;
+  box-shadow: 0 0 0 0.15rem rgba(107, 114, 128, 0.15);
+}
+
+/* Единственный зелёный акцент на странице корзины */
+.cart-demo .btn-cart {
+  background: var(--green);
+  border: 1px solid var(--green);
+  color: #fff;
+  border-radius: 6px;
+  padding: 0.45rem 1.1rem;
+  font-size: 0.95rem;
+}
+
+.cart-demo .btn-cart:hover,
+.cart-demo .btn-cart:focus {
+  background: var(--green-hover);
+  border-color: var(--green-hover);
+  color: #fff;
+}
+
+.cart-demo .btn-cart:disabled {
+  opacity: 0.55;
+}
+
+.cart-demo .btn-ghost {
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+
+.cart-demo .btn-ghost:hover {
+  background: var(--soft);
+  color: var(--ink);
+  border-color: #d1d5db;
+}
+
+.cart-demo .btn-text {
+  background: none;
+  border: none;
+  color: var(--blue);
+  font-size: 0.85rem;
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.cart-demo .btn-text:hover {
+  color: var(--ink);
+}
+
+.cart-demo .cart-error {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+  color: #991b1b;
+  font-size: 0.95rem;
+}
+
+.cart-demo .cart-result {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.cart-demo .cart-result h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--blue);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 1.5rem 0 0.75rem;
+}
+
+.cart-demo .cart-result h2:first-child {
+  margin-top: 0;
+}
+
+.cart-demo ul.cart-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.cart-demo ul.cart-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 1rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.95rem;
+}
+
+.cart-demo ul.cart-list li:last-child {
+  border-bottom: none;
+}
+
+.cart-demo ul.cart-list li .label {
+  color: var(--muted);
+}
+
+.cart-demo ul.cart-list li .value {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+.cart-demo ul.cart-list li.is-total {
+  background: var(--soft);
+  border-top: 1px solid var(--line);
+}
+
+.cart-demo ul.cart-list li.is-total .label {
+  color: var(--slate);
+}
+
+.cart-demo ul.cart-list li.is-total .value {
+  color: var(--blue);
+}
+
+.cart-demo ul.cart-list li.is-note .value {
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.cart-demo .cart-raw {
+  margin-top: 0.75rem;
+  padding: 1rem;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.cart-demo .form-text {
+  color: var(--muted);
+}
